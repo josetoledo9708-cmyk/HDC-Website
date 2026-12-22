@@ -401,7 +401,7 @@ Private preview for the same three authorized codes. Visual review on physical d
 - Cobertura corregida también en opciones, filtros, ordenación, ampliación de cartas, acceso, salas y búsqueda de rival.
 - Siguiente fase centrado; etiquetas ajustadas a sus botones y filas de sonidos más amplias y altas según su contenido.
 
-Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
+Prueba privada para un grupo cerrado de probadores.
 
 ### English
 
@@ -410,7 +410,7 @@ Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
 - Fixed backdrop coverage in settings, filters, sorting, card zoom, access, rooms and matchmaking.
 - Centered Next Phase; action captions fit their buttons and sound rows are wider and sized for their content.
 
-Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
+Private preview for a closed group of testers.
 
 ---
 
@@ -424,7 +424,7 @@ Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
 - La carta de selección de mazo conserva su marco y gana esquinas redondeadas y movimiento 3D; el botón de sala precarga la siguiente imagen para evitar huecos.
 - Auditoría de 2,683 campos de reglas visibles en la vista previa: traducción española completada para el catálogo.
 
-Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
+Prueba privada para un grupo cerrado de probadores.
 
 ### English
 
@@ -434,7 +434,7 @@ Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
 - Deck selection keeps its frame and gains rounded corners and gentle 3D motion; room art preloads the next image to avoid blank gaps.
 - Audited 2,683 rule fields shown in card previews; Spanish translations now cover the catalog.
 
-Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
+Private preview for a closed group of testers.
 
 ---
 
@@ -446,7 +446,7 @@ Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
 - La carta completa queda centrada, con esquinas redondeadas e inclinación 3D suave continua.
 - El rótulo y el movimiento se ajustan para que la carta no se recorte.
 
-Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
+Prueba privada para un grupo cerrado de probadores.
 
 ### English
 
@@ -454,7 +454,7 @@ Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
 - The full card is centered, with rounded corners and continuous gentle 3D tilt.
 - The label and motion are fitted to keep the card from being cropped.
 
-Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
+Private preview for a closed group of testers.
 
 ---
 
@@ -466,7 +466,7 @@ Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
 - Log junto al área segura izquierda; fase arriba a la derecha y vista previa debajo, con posiciones y tamaños ajustados a la pantalla.
 - Correcciones para reducir bandas laterales, espacio sobrante y superposición entre el log y la vista previa.
 
-Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
+Prueba privada para un grupo cerrado de probadores.
 
 ### English
 
@@ -474,7 +474,7 @@ Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
 - The log sits by the left safe area; phase controls are at the upper right and the card preview below, sized and positioned for the screen.
 - Fixes reduce side bars, unused space and overlap between the log and card preview.
 
-Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
+Private preview for a closed group of testers.
 
 ---
 
@@ -487,7 +487,7 @@ Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
 - La mano aumenta de tamaño al seleccionarla.
 - Pantalla completa sin bordes y selector de calidad de recursos para dispositivos con distinta capacidad.
 
-Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
+Prueba privada para un grupo cerrado de probadores.
 
 ### English
 
@@ -496,7 +496,7 @@ Prueba privada para ART4-WMPW-6HKZ, WVB5-BDBG-BBDR y 3YDF-DV67-YKP2.
 - The hand grows when selecting cards.
 - Borderless fullscreen and an asset quality selector for devices with different capabilities.
 
-Private preview for ART4-WMPW-6HKZ, WVB5-BDBG-BBDR and 3YDF-DV67-YKP2.
+Private preview for a closed group of testers.
 
 ---
 
